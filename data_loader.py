@@ -24,7 +24,8 @@ def load_all_data():
     customers = pd.read_csv("customers.csv")
     orders = pd.read_csv("daily_orders.csv")
 
-    # Clean spaces from column names
+    # Clean spaces from column names 
+    # new comment - checking git push
     inventory.columns = inventory.columns.str.strip()
 
     # Normalize both supported inventory schemas.
